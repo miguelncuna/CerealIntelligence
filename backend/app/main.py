@@ -103,6 +103,9 @@ ALLOWED_ORIGINS = [
     "http://127.0.0.1:5174",
     "http://localhost:5175",
     "http://127.0.0.1:5175",
+
+    # Frontend público em produção
+    "https://cereal-inteligente.onrender.com",
 ]
 
 if FRONTEND_URL:
@@ -964,6 +967,7 @@ if __name__ == "__main__":
         port=int(os.getenv("PORT", "8000")),
         reload=False,
     )
+
 
 
 

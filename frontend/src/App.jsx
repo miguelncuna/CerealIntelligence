@@ -1361,7 +1361,7 @@ function App() {
         {
           role: "assistant",
           content:
-            "Neste momento não consegui contactar o servidor de IA. Confirme se o FastAPI está ligado na porta 8000 e se a OPENAI_API_KEY está configurada.",
+            "Não foi possível contactar o Cereal IA neste momento. Verifique a sua ligação à internet e tente novamente.",
           error: true,
         },
       ]);
@@ -3371,6 +3371,7 @@ function ArticlePage({ article, onBack, onAskAI }) {
 }
 
 export default App;
+
 
 
 
