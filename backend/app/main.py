@@ -707,9 +707,8 @@ def health() -> dict[str, Any]:
 # ============================================================
 
 @app.get("/api/opportunities")
-def get_opportunities() -> list[dict[str, Any]]:
-
-    return load_opportunities()
+def get_opportunities() -> JSONResponse:
+    return utf8_json_response(load_opportunities())
 
 
 @app.get(
@@ -965,6 +964,7 @@ if __name__ == "__main__":
         port=int(os.getenv("PORT", "8000")),
         reload=False,
     )
+
 
 
 
