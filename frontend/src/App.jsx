@@ -2708,18 +2708,25 @@ function App() {
           </div>
         </div>
 
-        <div className="container footer-bottom">
-          <p>
-            DESENVOLVIDO COM MUITA HUMILDADE E APREÇO ÀS
-            TECNOLOGIAS EMERGENTES, POR MIGUEL JACINTO
-            NCUNA <span>🫆</span>
-          </p>
+                <div className="container footer-bottom">
+          <div className="footer-bottom-signature">
 
-          <small>
-            Agro Bussiness · Inteligência para o agro
-          </small>
-        </div>
-      </footer>
+            <span className="footer-bottom-line"></span>
+
+            <p>
+              DESENVOLVIDO COM MUITA HUMILDADE E APREÇO ÀS
+              TECNOLOGIAS EMERGENTES, POR MIGUEL JACINTO
+              NCUNA <span>🫆</span>
+            </p>
+
+            <small>
+              Agro Bussiness · Inteligência para o agro
+            </small>
+
+            <span className="footer-bottom-line"></span>
+
+          </div>
+        </div>      </footer>
 
       {selectedOpportunity && (
         <div
@@ -3364,6 +3371,8 @@ function ArticlePage({ article, onBack, onAskAI }) {
 }
 
 export default App;
+
+
 
 
 

@@ -4311,3 +4311,175 @@ img {
 
 
 
+
+/* ============================================================
+   FOOTER SIGNATURE — DESIGN PREMIUM
+   ============================================================ */
+
+.footer-bottom {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 54px;
+  padding: 30px 20px 26px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.footer-bottom-signature {
+  width: min(100%, 850px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.footer-bottom-line {
+  display: block;
+  width: 74px;
+  height: 1px;
+  margin: 0 auto 17px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(164, 196, 135, 0.70),
+    transparent
+  );
+  opacity: 0.8;
+}
+
+.footer-bottom-line:last-child {
+  margin: 17px auto 0;
+}
+
+/* FRASE ORIGINAL */
+.footer-bottom-signature p {
+  max-width: 850px;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+
+  color: rgba(218, 229, 218, 0.72);
+
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.9;
+  letter-spacing: 1.7px;
+
+  text-transform: uppercase;
+}
+
+/* NOME DO AUTOR */
+.footer-bottom-signature p {
+  text-wrap: balance;
+}
+
+/* EMOJI ORIGINAL — EFEITO SUAVE */
+.footer-bottom-signature p span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-left: 5px;
+
+  font-size: 13px;
+  line-height: 1;
+
+  transform: translateY(2px);
+
+  filter:
+    drop-shadow(0 0 4px rgba(164, 196, 135, 0.30));
+
+  animation: footerSignatureGlow 3.2s ease-in-out infinite;
+}
+
+/* PEQUENA ASSINATURA SECUNDÁRIA */
+.footer-bottom-signature small {
+  display: block;
+
+  margin-top: 13px;
+
+  color: rgba(139, 158, 143, 0.58);
+
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 1px;
+
+  text-align: center;
+}
+
+/* EFEITO DO EMOJI */
+@keyframes footerSignatureGlow {
+
+  0%,
+  100% {
+    transform: translateY(2px) scale(1);
+    opacity: 0.82;
+    filter:
+      drop-shadow(0 0 3px rgba(164, 196, 135, 0.20));
+  }
+
+  50% {
+    transform: translateY(0) scale(1.10);
+    opacity: 1;
+    filter:
+      drop-shadow(0 0 8px rgba(164, 196, 135, 0.48));
+  }
+
+}
+
+/* ============================================================
+   RESPONSIVO — TELEMÓVEL
+   ============================================================ */
+
+@media (max-width: 640px) {
+
+  .footer-bottom {
+    margin-top: 42px;
+    padding: 26px 16px 23px;
+  }
+
+  .footer-bottom-line {
+    width: 55px;
+    margin-bottom: 15px;
+  }
+
+  .footer-bottom-line:last-child {
+    margin-top: 15px;
+  }
+
+  .footer-bottom-signature p {
+    max-width: 330px;
+
+    font-size: 8px;
+    line-height: 1.85;
+    letter-spacing: 1.15px;
+  }
+
+  .footer-bottom-signature p span {
+    font-size: 12px;
+    margin-left: 4px;
+  }
+
+  .footer-bottom-signature small {
+    margin-top: 11px;
+
+    font-size: 7px;
+    letter-spacing: 0.7px;
+  }
+
+}
+
+/* ============================================================
+   REDUÇÃO DE MOVIMENTO
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .footer-bottom-signature p span {
+    animation: none;
+  }
+
+}
